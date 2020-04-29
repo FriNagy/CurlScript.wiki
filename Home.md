@@ -3,8 +3,6 @@ Welcome to the CurlScript wiki!
 Ich versuche auf diese Seite die Infos diverse Softwareprojekte 
 festzuhalten.
 
-zuerst mein Texteditor was durchgehend öfters eingesetzt wird
-derzeit ty.exe = OEM ty = ANSI tu.exe = UTF8 gesteuert durch cmdline 
 
 # Textpad ty/tx/tu
 
